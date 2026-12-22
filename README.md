@@ -28,7 +28,6 @@
 | Ваша система | Что скачать |
 | --- | --- |
 | **Windows 10 и 11** (64 бита, почти все компьютеры) | [Установщик](https://github.com/Heart-Community/Minecraft-Launcher-Releases/releases/latest/download/HeartLauncher_windows_x64-setup.exe) или [версия без установки](https://github.com/Heart-Community/Minecraft-Launcher-Releases/releases/latest/download/heart-launcher.exe) |
-| **Windows 10** (32 бита) | [Установщик](https://github.com/Heart-Community/Minecraft-Launcher-Releases/releases/latest/download/HeartLauncher_windows_x86-setup.exe) или [версия без установки](https://github.com/Heart-Community/Minecraft-Launcher-Releases/releases/latest/download/heart-launcher-x86.exe) |
 | **Ubuntu 22.04+, Debian 12+, Mint 21+** | [.deb](https://github.com/Heart-Community/Minecraft-Launcher-Releases/releases/latest/download/HeartLauncher_linux_amd64.deb) |
 | **Fedora, openSUSE** | [.rpm](https://github.com/Heart-Community/Minecraft-Launcher-Releases/releases/latest/download/HeartLauncher_linux_amd64.rpm) |
 | **Другой Linux** (64 бита) | [AppImage](https://github.com/Heart-Community/Minecraft-Launcher-Releases/releases/latest/download/HeartLauncher_linux_amd64.AppImage) |
@@ -36,7 +35,7 @@
 
 Все версии и список изменений лежат на странице [Releases](https://github.com/Heart-Community/Minecraft-Launcher-Releases/releases). Если ссылка отвечает «Not Found», эта версия ещё не опубликована.
 
-Версии для Linux, macOS и 32-битной Windows пока пробные: если что-то пойдёт не так, напишите нам. На 32-битной Windows игре не хватает памяти, поэтому она может тормозить и вылетать.
+Версии для Linux и macOS пока пробные: если что-то пойдёт не так, напишите нам. 32-битная Windows не поддерживается: игре не хватает памяти.
 
 Не знаете, какая у вас Windows? Откройте «Параметры» → «Система» → «О системе» и посмотрите строку «Тип системы».
 
